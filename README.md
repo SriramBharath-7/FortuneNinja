@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Don’t wait. The time will never be just right. – Napoleon Hill"
+"The only way to do great work is to love what you do. – Steve Jobs"
 
 🛡️ Cyber Tip:
-Use browser profiles to separate work and personal.
+Stay off illegal streaming/download sites.
 
 🧠 Challenge of the Day:
-Learn what an IP address is.
+Learn how two-factor authentication (2FA) works.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 28/11/2026, 12:57:42 pm
+🕒 Last updated: 29/11/2026, 12:29:24 pm
