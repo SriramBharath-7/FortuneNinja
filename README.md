@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"The only way to do great work is to love what you do. – Steve Jobs"
+"Keep your face always toward the sunshine—and shadows will fall behind you. – Walt Whitman"
 
 🛡️ Cyber Tip:
-Stay off illegal streaming/download sites.
+Turn off mic/camera access when not needed.
 
 🧠 Challenge of the Day:
-Learn how two-factor authentication (2FA) works.
+Understand the concept of 'defense in depth'.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 29/11/2026, 12:29:24 pm
+🕒 Last updated: 30/11/2026, 1:17:50 pm
