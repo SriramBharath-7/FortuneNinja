@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Keep your face always toward the sunshine—and shadows will fall behind you. – Walt Whitman"
+"Opportunities don’t happen. You create them. – Chris Grosser"
 
 🛡️ Cyber Tip:
-Turn off mic/camera access when not needed.
+Use different emails for work, personal, and sign-ups.
 
 🧠 Challenge of the Day:
-Understand the concept of 'defense in depth'.
+Explore how companies handle incident response.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 30/11/2026, 1:17:50 pm
+🕒 Last updated: 1/12/2026, 9:11:42 pm
