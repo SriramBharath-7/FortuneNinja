@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Opportunities don’t happen. You create them. – Chris Grosser"
+"Limit your “always” and your “nevers.” – Amy Poehler"
 
 🛡️ Cyber Tip:
-Use different emails for work, personal, and sign-ups.
+Avoid sharing screen without checking what’s visible.
 
 🧠 Challenge of the Day:
-Explore how companies handle incident response.
+Explore how cookies can be abused.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 1/12/2026, 9:11:42 pm
+🕒 Last updated: 3/12/2026, 2:45:30 am
