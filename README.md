@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Limit your “always” and your “nevers.” – Amy Poehler"
+"You are never too old to set another goal or to dream a new dream. – C.S. Lewis"
 
 🛡️ Cyber Tip:
-Avoid sharing screen without checking what’s visible.
+Keep your BIOS/UEFI firmware updated.
 
 🧠 Challenge of the Day:
-Explore how cookies can be abused.
+Read about brute force vs dictionary attacks.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 3/12/2026, 2:45:30 am
+🕒 Last updated: 4/12/2026, 6:20:15 am
