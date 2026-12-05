@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"You are never too old to set another goal or to dream a new dream. – C.S. Lewis"
+"Success is the sum of small efforts, repeated day-in and day-out. – Robert Collier"
 
 🛡️ Cyber Tip:
-Keep your BIOS/UEFI firmware updated.
+Avoid storing passwords in your browser.
 
 🧠 Challenge of the Day:
-Read about brute force vs dictionary attacks.
+Understand how HTTPS works.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 4/12/2026, 6:20:15 am
+🕒 Last updated: 5/12/2026, 12:49:23 pm
