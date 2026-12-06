@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Success is the sum of small efforts, repeated day-in and day-out. – Robert Collier"
+"Failure will never overtake me if my determination to succeed is strong enough. – Og Mandino"
 
 🛡️ Cyber Tip:
-Avoid storing passwords in your browser.
+Secure your IoT devices with custom passwords.
 
 🧠 Challenge of the Day:
-Understand how HTTPS works.
+Take notes on digital identity and authentication.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 5/12/2026, 12:49:23 pm
+🕒 Last updated: 6/12/2026, 12:35:57 pm
