@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Failure will never overtake me if my determination to succeed is strong enough. – Og Mandino"
+"Success is how high you bounce when you hit bottom. – George S. Patton"
 
 🛡️ Cyber Tip:
 Secure your IoT devices with custom passwords.
 
 🧠 Challenge of the Day:
-Take notes on digital identity and authentication.
+Google 'How does a VPN work?' and take notes.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 6/12/2026, 12:35:57 pm
+🕒 Last updated: 7/12/2026, 1:12:46 pm
