@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Life is 10% what happens to us and 90% how we react to it. – Charles R. Swindoll"
+"Wake up with determination. Go to bed with satisfaction."
 
 🛡️ Cyber Tip:
-Disable unused Bluetooth and location services.
+Don’t blindly open attachments, even if they seem safe.
 
 🧠 Challenge of the Day:
-Learn what a keylogger is and how to avoid it.
+Create a GitHub repo to track your cyber learning.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 8/12/2026, 4:12:41 pm
+🕒 Last updated: 9/12/2026, 4:27:00 pm
