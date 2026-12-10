@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Wake up with determination. Go to bed with satisfaction."
+"The quieter you become, the more you can hear."
 
 🛡️ Cyber Tip:
-Don’t blindly open attachments, even if they seem safe.
+Review your app permissions frequently.
 
 🧠 Challenge of the Day:
-Create a GitHub repo to track your cyber learning.
+Learn what a keylogger is and how to avoid it.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 9/12/2026, 4:27:00 pm
+🕒 Last updated: 10/12/2026, 7:39:51 pm
