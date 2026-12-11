@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"The quieter you become, the more you can hear."
+"Start where you are. Use what you have. Do what you can. – Arthur Ashe"
 
 🛡️ Cyber Tip:
-Review your app permissions frequently.
+Set parental controls on shared family devices.
 
 🧠 Challenge of the Day:
-Learn what a keylogger is and how to avoid it.
+Understand the concept of 'defense in depth'.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 10/12/2026, 7:39:51 pm
+🕒 Last updated: 11/12/2026, 8:15:14 pm
