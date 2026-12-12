@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Start where you are. Use what you have. Do what you can. – Arthur Ashe"
+"Every moment is a fresh beginning. – T.S. Eliot"
 
 🛡️ Cyber Tip:
-Set parental controls on shared family devices.
+Be skeptical of 'too good to be true' online offers.
 
 🧠 Challenge of the Day:
-Understand the concept of 'defense in depth'.
+Look up different malware payloads and delivery methods.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 11/12/2026, 8:15:14 pm
+🕒 Last updated: 12/12/2026, 8:03:19 pm
