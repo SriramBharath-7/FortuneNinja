@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Every moment is a fresh beginning. – T.S. Eliot"
+"It does not matter how slowly you go as long as you do not stop. – Confucius"
 
 🛡️ Cyber Tip:
-Be skeptical of 'too good to be true' online offers.
+Avoid storing passwords in your browser.
 
 🧠 Challenge of the Day:
-Look up different malware payloads and delivery methods.
+Understand the role of a SIEM tool (Security Info Event Mgmt).
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 12/12/2026, 8:03:19 pm
+🕒 Last updated: 13/12/2026, 6:31:00 pm
