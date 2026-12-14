@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"It does not matter how slowly you go as long as you do not stop. – Confucius"
+"It’s going to be hard, but hard does not mean impossible."
 
 🛡️ Cyber Tip:
-Avoid storing passwords in your browser.
+Be skeptical of 'too good to be true' online offers.
 
 🧠 Challenge of the Day:
-Understand the role of a SIEM tool (Security Info Event Mgmt).
+Watch a video about how phishing attacks work.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 13/12/2026, 6:31:00 pm
+🕒 Last updated: 14/12/2026, 7:12:30 pm
