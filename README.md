@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"It’s going to be hard, but hard does not mean impossible."
+"Everything has beauty, but not everyone can see. – Confucius"
 
 🛡️ Cyber Tip:
-Be skeptical of 'too good to be true' online offers.
+Keep your software and OS updated regularly.
 
 🧠 Challenge of the Day:
-Watch a video about how phishing attacks work.
+Research about TOR and its uses.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 14/12/2026, 7:12:30 pm
+🕒 Last updated: 16/12/2026, 12:48:45 am
