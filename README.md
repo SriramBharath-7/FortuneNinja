@@ -10,12 +10,12 @@
 "It’s going to be hard, but hard does not mean impossible."
 
 🛡️ Cyber Tip:
-Don’t overshare your location online.
+Don't trust browser pop-ups asking for updates.
 
 🧠 Challenge of the Day:
-Research how password hashing works.
+Understand what a port scan is.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 16/12/2026, 5:07:32 pm
+🕒 Last updated: 17/12/2026, 11:02:38 am
