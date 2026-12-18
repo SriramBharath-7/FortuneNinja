@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"It’s going to be hard, but hard does not mean impossible."
+"In cybersecurity, assume breach. Always."
 
 🛡️ Cyber Tip:
-Don't trust browser pop-ups asking for updates.
+Configure privacy settings on all social platforms.
 
 🧠 Challenge of the Day:
-Understand what a port scan is.
+Learn how two-factor authentication (2FA) works.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 17/12/2026, 11:02:38 am
+🕒 Last updated: 18/12/2026, 10:27:35 am
