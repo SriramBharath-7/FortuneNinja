@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Wake up with determination. Go to bed with satisfaction."
+"Everything you’ve ever wanted is on the other side of fear. – George Addair"
 
 🛡️ Cyber Tip:
-Turn off auto-connect for Wi-Fi on your devices.
+Be wary of downloading cracked software.
 
 🧠 Challenge of the Day:
-Understand the difference between IDS and IPS.
+Read about zero-day vulnerabilities.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 19/12/2026, 10:20:51 am
+🕒 Last updated: 20/12/2026, 10:09:56 am
