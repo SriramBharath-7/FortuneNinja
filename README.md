@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Everything you’ve ever wanted is on the other side of fear. – George Addair"
+"Do not wait to strike till the iron is hot; but make it hot by striking. – William Butler Yeats"
 
 🛡️ Cyber Tip:
-Be wary of downloading cracked software.
+Keep your browser extensions to a minimum.
 
 🧠 Challenge of the Day:
-Read about zero-day vulnerabilities.
+Understand phishing vs spear-phishing.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 20/12/2026, 10:09:56 am
+🕒 Last updated: 21/12/2026, 10:38:30 am
