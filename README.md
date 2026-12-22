@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Do not wait to strike till the iron is hot; but make it hot by striking. – William Butler Yeats"
+"The greatest wealth is to live content with little. – Plato"
 
 🛡️ Cyber Tip:
-Keep your browser extensions to a minimum.
+Set parental controls on shared family devices.
 
 🧠 Challenge of the Day:
-Understand phishing vs spear-phishing.
+Research the importance of patch management.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 21/12/2026, 10:38:30 am
+🕒 Last updated: 22/12/2026, 11:55:38 am
