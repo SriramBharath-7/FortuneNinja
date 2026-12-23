@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"The greatest wealth is to live content with little. – Plato"
+"Courage doesn’t always roar. Sometimes courage is the quiet voice at the end of the day saying, 'I will try again tomorrow.' – Mary Anne Radmacher"
 
 🛡️ Cyber Tip:
-Set parental controls on shared family devices.
+Use a password manager to store your credentials securely.
 
 🧠 Challenge of the Day:
-Research the importance of patch management.
+Explore Google Dorking (theory only for now).
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 22/12/2026, 11:55:38 am
+🕒 Last updated: 23/12/2026, 11:14:05 am
