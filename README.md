@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Courage doesn’t always roar. Sometimes courage is the quiet voice at the end of the day saying, 'I will try again tomorrow.' – Mary Anne Radmacher"
+"You become what you believe. – Oprah Winfrey"
 
 🛡️ Cyber Tip:
-Use a password manager to store your credentials securely.
+Understand the risks of clicking shortened URLs.
 
 🧠 Challenge of the Day:
-Explore Google Dorking (theory only for now).
+Understand cyber laws in your country.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 23/12/2026, 11:14:05 am
+🕒 Last updated: 24/12/2026, 11:17:15 am
