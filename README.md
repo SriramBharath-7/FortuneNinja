@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Don’t raise your voice, improve your argument. – Desmond Tutu"
+"The best security tool is a curious mind."
 
 🛡️ Cyber Tip:
-Update default passwords on new devices immediately.
+Report suspicious emails or accounts to IT/security teams.
 
 🧠 Challenge of the Day:
-Understand browser fingerprinting.
+Try disabling all unnecessary permissions on one app.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 25/12/2026, 11:08:13 am
+🕒 Last updated: 26/12/2026, 11:03:04 am
