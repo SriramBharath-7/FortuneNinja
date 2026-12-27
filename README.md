@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"The best security tool is a curious mind."
+"If you want something you've never had, you must be willing to do something you've never done. – Thomas Jefferson"
 
 🛡️ Cyber Tip:
-Report suspicious emails or accounts to IT/security teams.
+Don't trust unsolicited tech support calls.
 
 🧠 Challenge of the Day:
-Try disabling all unnecessary permissions on one app.
+Create a GitHub repo to track your cyber learning.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 26/12/2026, 11:03:04 am
+🕒 Last updated: 27/12/2026, 10:53:34 am
