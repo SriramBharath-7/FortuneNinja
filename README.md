@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"If you want something you've never had, you must be willing to do something you've never done. – Thomas Jefferson"
+"Believe you can and you're halfway there. – Theodore Roosevelt"
 
 🛡️ Cyber Tip:
-Don't trust unsolicited tech support calls.
+Don't trust browser pop-ups asking for updates.
 
 🧠 Challenge of the Day:
-Create a GitHub repo to track your cyber learning.
+Understand the impact of zero-trust architecture.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 27/12/2026, 10:53:34 am
+🕒 Last updated: 28/12/2026, 11:22:58 am
