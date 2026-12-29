@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Believe you can and you're halfway there. – Theodore Roosevelt"
+"Try to be a rainbow in someone’s cloud. – Maya Angelou"
 
 🛡️ Cyber Tip:
-Don't trust browser pop-ups asking for updates.
+Disable macro settings in Microsoft Office.
 
 🧠 Challenge of the Day:
-Understand the impact of zero-trust architecture.
+Understand what data leakage is.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 28/12/2026, 11:22:58 am
+🕒 Last updated: 29/12/2026, 12:21:59 pm
