@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Try to be a rainbow in someone’s cloud. – Maya Angelou"
+"Doubt kills more dreams than failure ever will. – Suzy Kassem"
 
 🛡️ Cyber Tip:
-Disable macro settings in Microsoft Office.
+Don’t accept random Facebook/LinkedIn requests.
 
 🧠 Challenge of the Day:
-Understand what data leakage is.
+Research the use of firewalls in cloud environments.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 29/12/2026, 12:21:59 pm
+🕒 Last updated: 30/12/2026, 11:25:20 am
