@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Doubt kills more dreams than failure ever will. – Suzy Kassem"
+"Success is the sum of small efforts, repeated day-in and day-out. – Robert Collier"
 
 🛡️ Cyber Tip:
-Don’t accept random Facebook/LinkedIn requests.
+Avoid sharing screen without checking what’s visible.
 
 🧠 Challenge of the Day:
-Research the use of firewalls in cloud environments.
+Learn how to use a secure email provider.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 30/12/2026, 11:25:20 am
+🕒 Last updated: 31/12/2026, 11:26:45 am
