@@ -7,15 +7,15 @@
 
 ```bash
 📜 Quote of the Day:
-"Success is the sum of small efforts, repeated day-in and day-out. – Robert Collier"
+"Don’t watch the clock; do what it does. Keep going. – Sam Levenson"
 
 🛡️ Cyber Tip:
-Avoid sharing screen without checking what’s visible.
+If something feels off, trust your instincts.
 
 🧠 Challenge of the Day:
-Learn how to use a secure email provider.
+Track your learning in Notion or Obsidian.
 ```
 
 > 🧙‍♂️ Stay sharp, warrior. Return tomorrow for your next fortune.
 
-🕒 Last updated: 31/12/2026, 11:26:45 am
+🕒 Last updated: 1/1/2027, 11:54:11 am
